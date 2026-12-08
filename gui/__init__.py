@@ -1,0 +1,1 @@
+"""PySide6 + win7qt graphical interface for the Batch AV1 Encoder."""

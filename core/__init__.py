@@ -1,0 +1,1 @@
+"""Core business logic for the Batch AV1 Encoder (UI-independent)."""

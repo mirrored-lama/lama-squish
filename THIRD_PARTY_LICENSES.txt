@@ -1,0 +1,35 @@
+THIRD-PARTY LICENSES AND NOTICES
+
+This repository contains source code licensed under the MIT License (see LICENSE).
+It also bundles or integrates with the following third-party software:
+
+------------------------------------------------------------------------
+1. Bundled Binary (tracked in bin/ab-av1.exe)
+------------------------------------------------------------------------
+- ab-av1
+  Source: https://github.com/alexheretic/ab-av1
+  License: MIT License
+
+  Note: If you redistribute binaries from this repository, include the
+  full upstream MIT license text and copyright notice from the
+  alexheretic/ab-av1 repository.
+
+------------------------------------------------------------------------
+2. External Dependencies (not bundled in this repository)
+------------------------------------------------------------------------
+Users install these separately via pip or system package managers:
+
+- PySide6 (Qt for Python)
+  License: LGPL-3.0 / GPL-3.0 / Commercial (The Qt Company)
+
+- pywinpty (Windows ConPTY bindings)
+  Source: https://github.com/andfoy/pywinpty
+  License: MIT License
+
+- win7qt (optional Windows 7 Aero theme adapter)
+  Source: https://github.com/mirrored-lama/win7qt
+  License: See upstream repository
+
+- FFmpeg / ffprobe (with SVT-AV1 and libvmaf)
+  Source: https://ffmpeg.org/
+  License: LGPL-2.1+ or GPL-2.0+ depending on user build configuration

@@ -1,0 +1,27 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# External FFmpeg binaries (users install separately; ab-av1.exe is tracked in repo)
+ffmpeg.exe
+ffprobe.exe
+bin/ffmpeg.exe
+bin/ffprobe.exe
+tools/ffmpeg.exe
+tools/ffprobe.exe
+essential/ffmpeg.exe
+essential/ffprobe.exe
+
+# App runtime state & user profiles
+.profiles/
+.active_profile.txt
+.last_root.txt
+.ui_theme.txt
+.probe_cache.json
+.failed_cache.json
+.ab-av1_temp/
+master_encode_log.csv
+compressed_out/
+.patcher_backups/

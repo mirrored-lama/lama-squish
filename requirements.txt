@@ -1,0 +1,8 @@
+﻿# Core GUI dependency (Windows, Linux, macOS)
+PySide6>=6.5
+
+# Live sub-second ConPTY progress bars on Windows (Linux/macOS use Python stdlib pty)
+pywinpty>=2.0; sys_platform == "win32"
+
+# Experimental Windows 7 Light / Aero theme from GitHub (falls back to Dark PySide6 if absent)
+win7qt @ git+https://github.com/mirrored-lama/win7qt.git
